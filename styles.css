@@ -71,14 +71,20 @@ body::before {
 .orb {
   display: grid;
   place-items: center;
-  width: 104px;
-  height: 104px;
+  width: 116px;
+  height: 116px;
   margin-bottom: 28px;
-  border-radius: 32px;
-  font-size: 56px;
+  border-radius: 34px;
+  overflow: hidden;
   background: linear-gradient(145deg, rgba(88,230,255,.18), rgba(154,124,255,.2));
   border: 1px solid rgba(255,255,255,.18);
   box-shadow: inset 0 0 40px rgba(255,255,255,.08), 0 18px 60px rgba(88,230,255,.16);
+}
+
+.orb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .eyebrow {
@@ -185,7 +191,7 @@ footer {
   .shell { width: min(100% - 22px, 1040px); padding-top: 18px; }
   .hero { min-height: auto; padding: 30px 22px; }
   .grid.two { grid-template-columns: 1fr; }
-  .orb { width: 86px; height: 86px; font-size: 46px; border-radius: 26px; }
+  .orb { width: 92px; height: 92px; border-radius: 28px; }
   footer { flex-wrap: wrap; }
 }
 
